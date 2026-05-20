@@ -1,0 +1,8 @@
+1. Open PowerShell in this project folder.
+2. Run: .\run-local.bat
+3. Wait for browser tabs to open.
+4. Login URL: http://localhost:3550/login
+
+Demo credentials:
+- Admin: admin@psychometric.local / System123
+- Candidate: candidate@psychometric.local / Demo123
