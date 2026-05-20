@@ -48,7 +48,7 @@ For newly created users, password format is:
 
 Example:
 
-- `John Doe` -> `John123`
+- `Kudakwashe Kaseke` -> `Kudakwashe123`
 
 ## Project Structure
 
